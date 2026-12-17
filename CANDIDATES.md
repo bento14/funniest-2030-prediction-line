@@ -83,3 +83,19 @@ answered Mom" (active, shorter, punch word last).
 Final (122 chars): In 2030, our family-chat AI will summarize
 412 messages: "Dinner Sunday, Dad's glasses are lost, and
 nobody answered Mom."
+
+## Finisher second editing pass (fresh session, pre-submit)
+Re-judged criterion by criterion against the v1 fern line and
+against two new tightened variants of #24:
+- Variant A (drop "our", 118 chars): faster, but the chat stops
+  being the reader's own family; c4 wholesomeness drops.
+- Variant B ("condense 412 messages into:", 126 chars): more
+  formal, less like the summary button people already tap; c1
+  realistic-prediction and c5 punch both drop.
+- Kept original #24: c1 chat summaries are already ordinary, so
+  the prediction stings as plausible; c2 specificity (412, Sunday,
+  lost glasses) is the wit; c3 nobody needs the future explained;
+  c4 Mom/Dad/Sunday dinner is warm and G-rated; c5 three beats,
+  shortest sting last, one breath aloud.
+Decision: ship #24 unchanged at 122 chars; only the entry code
+and notes were revised in this pass, not the judged line.
