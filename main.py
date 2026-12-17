@@ -1,17 +1,16 @@
-"""The Funniest 2030 Prediction in One Line.
+"""The Funniest 2030 Prediction in One Line (v2).
 
 One wholesome, believable prediction, at most 160 characters:
-a fern with a soil sensor and calendar access behaves like a
-busy colleague — it books watering, reschedules twice, and
-files the owner's excuses under recurring events.
+a family-chat AI summarizes 412 messages into Sunday dinner,
+Dad's lost glasses, and the question nobody answered Mom on.
 """
 
 from pathlib import Path
 
 LINE = (
-    'In 2030, my fern will book "Water me" on my calendar, '
-    "reschedule it twice, then file my excuses under "
-    "recurring events."
+    "In 2030, our family-chat AI will summarize 412 messages: "
+    '"Dinner Sunday, Dad\'s glasses are lost, and nobody '
+    'answered Mom."'
 )
 OUTPUT_FILE = Path("/output/entry.txt")
 
