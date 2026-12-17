@@ -10,5 +10,6 @@ prediction about the world in 2030, at most 160 characters.
 `main.py` writes the line to `/output/entry.txt`. The prediction:
 a family-chat AI summarizes 412 messages into Sunday dinner,
 Dad's lost glasses, and nobody answering Mom. `CANDIDATES.md`
-holds the 25-candidate v2 pool,
-the criterion-sliced gate, and the second editing pass.
+holds the 25-candidate v2 pool, the criterion-sliced gate, the
+builder's second editing pass, and the finisher's fresh-session
+re-read that froze the line at 122 characters before submit.
