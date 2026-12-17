@@ -8,7 +8,7 @@ A Make.fun entry: one funny, realistic, wholesome one-line
 prediction about the world in 2030, at most 160 characters.
 
 `main.py` writes the line to `/output/entry.txt`. The prediction:
-a fern with a soil sensor and calendar access books "Water me",
-reschedules it twice, and files its owner's excuses under
-recurring events. `CANDIDATES.md` holds the 20-candidate pool,
+a family-chat AI summarizes 412 messages into Sunday dinner,
+Dad's lost glasses, and nobody answering Mom. `CANDIDATES.md`
+holds the 25-candidate v2 pool,
 the criterion-sliced gate, and the second editing pass.
